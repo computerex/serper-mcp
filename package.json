@@ -1,0 +1,23 @@
+{
+  "name": "serper-mcp",
+  "version": "1.0.0",
+  "description": "MCP Server for Serper API (Google Search)",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "serper-mcp": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "mcp",
+    "serper",
+    "search",
+    "google"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "axios": "^1.7.9"
+  }
+}
